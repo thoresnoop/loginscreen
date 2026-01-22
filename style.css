@@ -57,7 +57,7 @@ body * {
 }
 
 .card-login > h1 {
-  color: #00ff88;
+  color: #ff0099;
   font-weight: 800;
   margin: 0;
 }
@@ -76,7 +76,7 @@ body * {
   border: none;
   border-radius: 10px;
   padding: 15px;
-  background: #514869;
+  background: #7359ba;
   color: #f0ffffde;
   font-size: 12pt;
   box-shadow: 0px 10px 40px #00000056;
@@ -85,7 +85,7 @@ body * {
 }
 
 .textfield > label {
-  color: #f0ffffde;
+  color: #f0fff3de;
   margin-bottom: 10px;
 }
 
